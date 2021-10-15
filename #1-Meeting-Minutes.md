@@ -1,5 +1,6 @@
 The first meeting was held on Oct.10.
-  [issue] The problem was quite obvious, we need to came up with our initial UI design and a CRC card that backs up our UI designs.
+  
+[issue] The problem was quite obvious, we need to came up with our initial UI design and a CRC card that backs up our UI designs.
 
 Tasks Finished:
   [PROJECTS](https://github.com/CMPUT301F21T14/HAVE_IT/projects): The whole team project is divided into several sub-projects. This division would make the tracking of work in progress much easier, and the work separation among team members will be concise and clear.
