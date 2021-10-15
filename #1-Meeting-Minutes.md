@@ -1,2 +1,4 @@
-This is the page for the first meeting
+The first meeting was held on Oct.10.
+
+
 
