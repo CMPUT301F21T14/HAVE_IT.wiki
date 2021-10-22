@@ -5,5 +5,6 @@ jianbang
 yshen1
 wenzhuo3
 ruiqing2
+songkun
 
 [issue] Project meet and assignments arrangement
