@@ -1,0 +1,9 @@
+The second meeting was held on Oct.21.
+
+Attendance:
+jianbang
+yshen1
+wenzhuo3
+ruiqing2
+
+[issue] Project meet and assignments arrangement
