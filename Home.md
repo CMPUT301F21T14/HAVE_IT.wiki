@@ -1,9 +1,10 @@
 Welcome to the HAVE_IT wiki!
 
+# Project milepoints
 
 ## PART 1
 
-Group form
+[Group form](https://github.com/CMPUT301F21T14/HAVE_IT)
 
 ## PART 2
 
@@ -13,7 +14,7 @@ Group form
 
 [Project Backlog](https://github.com/CMPUT301F21T14/HAVE_IT/projects)
 
-### Gourp Meetings
+# Gourp Meetings
 
 [#1 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%231-Meeting-Minutes)
 
