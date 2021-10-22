@@ -4,11 +4,11 @@ Welcome to the HAVE_IT wiki!
 
 [#2 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%232-Meeting)
 
-PART 1
+## PART 1
 
 Group form
 
-PART 2
+## PART 2
 
 [CRC](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part2_preperation_files/cmput301_preparation_CRC.pdf)
 
