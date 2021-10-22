@@ -1,6 +1,6 @@
 The first meeting was held on Oct.10.
   
-[issue] The problem was quite obvious, we need to came up with our initial UI design and a CRC card that backs up our UI designs.
+[issue](https://github.com/CMPUT301F21T14/HAVE_IT/issues): The problem was quite obvious, we need to came up with our initial UI design and a CRC card that backs up our UI designs.
 
 Tasks Finished:
 
