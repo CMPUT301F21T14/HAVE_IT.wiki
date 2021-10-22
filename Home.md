@@ -1,8 +1,5 @@
 Welcome to the HAVE_IT wiki!
 
-[#1 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%231-Meeting-Minutes)
-
-[#2 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%232-Meeting)
 
 ## PART 1
 
@@ -15,3 +12,9 @@ Group form
 [User Interface](https://www.figma.com/file/WWTz5yyjQa5DiuOjyexMZ4/CMPUT301F21T14?node-id=48%3A1344)
 
 [Project Backlog](https://github.com/CMPUT301F21T14/HAVE_IT/projects)
+
+### Gourp Meetings
+
+[#1 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%231-Meeting-Minutes)
+
+[#2 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%232-Meeting)
