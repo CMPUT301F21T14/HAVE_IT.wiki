@@ -7,4 +7,4 @@ wenzhuo3
 ruiqing2
 songkun
 
-[issue] Project meet and assignments arrangement
+[issue] Project meet and assignments arrangement with response from TA on project part 2
