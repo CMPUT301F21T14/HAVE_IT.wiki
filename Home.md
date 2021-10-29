@@ -14,6 +14,17 @@ Welcome to the HAVE_IT wiki!
 
 [Project Backlog](https://github.com/CMPUT301F21T14/HAVE_IT/projects)
 
+## PART 3 Half-Way Checkpoint
+
+Develop a usable, interactive, mobile application.
+
+Refine object-oriented design.
+
+Produce tests.
+
+Follow scrum practices.
+
+
 # Gourp Meetings
 
 [#1 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%231-Meeting-Minutes)
