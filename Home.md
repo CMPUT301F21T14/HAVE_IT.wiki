@@ -36,3 +36,5 @@ Follow scrum practices.
 [#4 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%234-meeting)
 
 [#5 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%235-Meeting-Minutes)
+
+[#6 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%236-meeting)
