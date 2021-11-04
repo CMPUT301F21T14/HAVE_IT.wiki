@@ -6,7 +6,7 @@ Nov.1 Participants: yshen1 wenzhuo3 ruiqing2 songkun jianbang
 
 wenzhuo3: testing on the user story done
 
-ruiqing2: UML graph building, 
+ruiqing2: UML graph building, [issue1.7](https://github.com/CMPUT301F21T14/HAVE_IT/issues/16)
 
 [issue]: Javadoc writing
 
