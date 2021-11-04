@@ -1,6 +1,6 @@
 Welcome to the HAVE_IT wiki!
 
-# Project milepoints
+# Project mile points
 
 ## PART 1
 
@@ -25,7 +25,7 @@ Produce tests.
 Follow scrum practices.
 
 
-# Gourp Meetings
+# Group Meetings
 
 [#1 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%231-Meeting-Minutes)
 
