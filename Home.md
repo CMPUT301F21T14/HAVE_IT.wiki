@@ -33,7 +33,7 @@ See the unit testing and intent testing in the source file.
 
 **Object-Oriented Design:**
 
-As the data are stored in the firestore database, this has an individual UML class diagram.
+As the data are stored in the firestore database, this has an individual UML class diagram.    
 [Android Application UML class diagram](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part3/UMLAndroidApplication.pdf)    
 [Firestore database UML class diagram](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part3/UMLFirestore.pdf)
 
