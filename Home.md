@@ -17,7 +17,10 @@ Welcome to the HAVE_IT wiki!
 ## PART 3 Half-Way Checkpoint
 **Addressing Feedback:**
 
-This is done according to the feedbacks through discord.
+This is done according to the feedbacks through discord.    
+Noting somewhere exactly which user story/stories each of your differently numbered issues encompasses    
+A class that handle data from database (now using interface to manage instead)    
+Check for spell errors in UI Mockups
 
 **Code Base of Prototype:**
 
