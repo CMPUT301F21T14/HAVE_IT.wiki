@@ -47,7 +47,7 @@ As the data are stored in the firestore database, this has an individual UML cla
 
 **Sprint Planning and Reviews:**
 
-See the meeting part below.
+See [meetings](https://github.com/CMPUT301F21T14/HAVE_IT/wiki#group-meetings)
 
 **Demonstration:**
 
