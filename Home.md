@@ -1,6 +1,6 @@
 Welcome to the HAVE_IT wiki!
 
-# Project mile points
+# Project Landmarks
 
 ## PART 1
 
