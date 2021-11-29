@@ -60,7 +60,7 @@ To be demonstrated Nov.18,2021.
 
 Github
 
-## PART 3 Half-Way Checkpoint
+## PART 4 Final Checkpoint
 **Addressing Feedback:**
 
 This is done according to the feedbacks through discord.    
