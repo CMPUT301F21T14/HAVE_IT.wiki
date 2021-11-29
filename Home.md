@@ -82,8 +82,7 @@ See the unit testing and intent testing in the source file.
 
 **Object-Oriented Design:**
 
-As the data are stored in the firestore database, this has an individual UML class diagram.    
-[UML class diagram](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part3/UMLAndroidApplication.pdf)    
+[UML class diagram](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part4/UMLClassDiagram.pdf)    
 
 **Product Backlog:**
 
@@ -102,6 +101,8 @@ See [meetings](https://github.com/CMPUT301F21T14/HAVE_IT/wiki#group-meetings)
 **Demonstration:**
 
 To be demonstrated Dec.2.2021
+
+[Slides for presentation](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part4/HAVE%20IT%20PHOEN%20APP.pptx)
 
 **Tool use:**
 
