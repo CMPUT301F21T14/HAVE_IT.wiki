@@ -80,3 +80,6 @@ Github
 [#7 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%237-meeting)
 
 [#8 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%238-Meeting)
+
+[#9 meeting](https://github.com/CMPUT301F21T14/HAVE_IT/wiki/%239-Meeting)
+
