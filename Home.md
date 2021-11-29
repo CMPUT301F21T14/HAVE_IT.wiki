@@ -60,7 +60,52 @@ To be demonstrated Nov.18,2021.
 
 Github
 
+## PART 3 Half-Way Checkpoint
+**Addressing Feedback:**
 
+This is done according to the feedbacks through discord.    
+Some of the mis provide feedbacks are discovered with TA's help and resolved
+
+UML has been changed to a better way following teh UML restrictions
+
+**Code Base of Prototype:**
+
+See the main branch in repository.
+
+**Code Documentation:**
+
+See the main branch in repository. The source files have corresponding javadoc.
+
+**Test Cases:**
+
+See the unit testing and intent testing in the source file.
+
+**Object-Oriented Design:**
+
+As the data are stored in the firestore database, this has an individual UML class diagram.    
+[UML class diagram](https://github.com/CMPUT301F21T14/HAVE_IT/blob/main/doc/part3/UMLAndroidApplication.pdf)    
+
+**Product Backlog:**
+
+[Backlog project](https://github.com/CMPUT301F21T14/HAVE_IT/projects/8)
+
+**User Interface Mockups and Storyboard Sequences:**
+
+Refer to demo as well
+
+[User Interface](https://www.figma.com/file/WWTz5yyjQa5DiuOjyexMZ4/CMPUT301F21T14?node-id=48%3A1344)
+
+**Sprint Planning and Reviews:**
+
+See [meetings](https://github.com/CMPUT301F21T14/HAVE_IT/wiki#group-meetings)
+
+**Demonstration:**
+
+To be demonstrated Dec.2.2021
+
+**Tool use:**
+
+Github
 
 
 # Group Meetings
